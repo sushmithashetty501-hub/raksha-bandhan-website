@@ -17,7 +17,7 @@ for n in names:
     js.append(f'''      "{n}": {{
         role: "{tag}",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
