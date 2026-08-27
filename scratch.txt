@@ -112,7 +112,7 @@
       "Rathan": {
         role: "the amazing brother",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -120,7 +120,7 @@
       "Mithun": {
         role: "the amazing brother",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -128,7 +128,7 @@
       "Samarth": {
         role: "the fun one",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -136,7 +136,7 @@
       "Sukesh": {
         role: "the cool cousin",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -144,7 +144,7 @@
       "Sandarshan": {
         role: "the cool cousin",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -152,7 +152,7 @@
       "Adhu Anna": {
         role: "the cool cousin",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -160,7 +160,7 @@
       "Pavi Anna Makkimane": {
         role: "the amazing brother",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -168,7 +168,7 @@
       "Veera Anna": {
         role: "the amazing brother",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -176,7 +176,7 @@
       "Sura": {
         role: "always smiling",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -184,7 +184,7 @@
       "Madhu Anna": {
         role: "the amazing brother",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -192,7 +192,7 @@
       "Manu Anna": {
         role: "the amazing brother",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -200,7 +200,7 @@
       "Vinod Anna": {
         role: "the amazing brother",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -208,7 +208,7 @@
       "Chinna": {
         role: "the cool cousin",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -216,7 +216,7 @@
       "Nanda Anna": {
         role: "the cool cousin",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -224,7 +224,7 @@
       "Pradeep Anna": {
         role: "the amazing brother",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -232,7 +232,7 @@
       "Rithvik": {
         role: "the cool cousin",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -240,7 +240,7 @@
       "Nadmani Pavi Anna": {
         role: "always smiling",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -248,7 +248,7 @@
       "Abhi": {
         role: "the cool cousin",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -256,7 +256,7 @@
       "Prasha Anna": {
         role: "always smiling",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -264,7 +264,7 @@
       "Ravi Anna": {
         role: "the fun one",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -272,7 +272,7 @@
       "Raja Anna": {
         role: "the amazing brother",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
@@ -280,7 +280,7 @@
       "Ragu Anna": {
         role: "the cool cousin",
         paragraphs: [
-          "Happy Raksha Bandhan! Even though we don't meet every day, the bond we share is always special.",
+          "Happy Raksha Bandhan! Even though we might not see each other every day, the bond we share is always special.",
           "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
           "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
         ]
