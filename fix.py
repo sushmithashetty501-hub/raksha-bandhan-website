@@ -47,6 +47,10 @@ original_js = """      Sanath: {
 
 # The new brothers
 names = ['Rathan', 'Mithun', 'Samarth', 'Sukesh', 'Sandarshan', 'Adhu Anna', 'Pavi Anna Makkimane', 'Veera Anna', 'Sura', 'Madhu Anna', 'Manu Anna', 'Vinod Anna', 'Chinna', 'Nanda Anna', 'Pradeep Anna', 'Rithvik', 'Nadmani Pavi Anna', 'Abhi', 'Prasha Anna', 'Ravi Anna', 'Raja Anna', 'Ragu Anna', 'Santhosh Anna']
+
+# SORT ALPHABETICALLY
+names.sort()
+
 tags = ['the amazing brother', 'the cool cousin', 'the fun one', 'always smiling']
 
 random.seed(42)
@@ -90,4 +94,4 @@ content = js_pattern.sub(js_replacement, content)
 with open('index.html', 'w', encoding='utf-8') as f:
     f.write(content)
 
-print("Fixed duplicates and added Santhosh Anna.")
+print("Sorted alphabetically.")
