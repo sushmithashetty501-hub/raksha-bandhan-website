@@ -303,14 +303,18 @@
     }
 
     .orbit-field {
-      position: relative;
-      width: min(920px, 92vw);
-      height: 60vh;
-      min-height: 420px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 3rem 2rem;
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding-bottom: 5vh;
     }
 
     .planet {
-      position: absolute;
+      position: relative;
       width: 190px;
       cursor: pointer;
       text-align: center;
@@ -328,21 +332,15 @@
       border-radius: 20px;
     }
 
-    .planet:nth-child(1) {
-      top: 2%;
-      left: 4%;
+    .planet:nth-child(3n+1) {
       animation-delay: 0s;
     }
 
-    .planet:nth-child(2) {
-      top: 30%;
-      left: 38%;
+    .planet:nth-child(3n+2) {
       animation-delay: 1.4s;
     }
 
-    .planet:nth-child(3) {
-      top: 4%;
-      left: 70%;
+    .planet:nth-child(3n) {
       animation-delay: 2.8s;
     }
 
@@ -381,6 +379,18 @@
       object-position: center top;
       border-radius: 50%;
       display: block;
+    }
+
+    .planet-orb .initial {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+      font-family: 'Cormorant SC', serif;
+      font-size: 4rem;
+      color: #fff6df;
+      text-shadow: 0 2px 10px rgba(0,0,0,0.5);
     }
 
     @keyframes wobble {
@@ -561,21 +571,13 @@
 
     @media (max-width: 720px) {
       .orbit-field {
-        height: auto;
-        min-height: unset;
+        gap: 2.5rem 1rem;
       }
 
       .planet {
-        position: static;
-        width: 82%;
-        margin: 0 auto 3rem;
-      }
-
-      .planet:nth-child(1),
-      .planet:nth-child(2),
-      .planet:nth-child(3) {
-        top: auto;
-        left: auto;
+        width: 45%;
+        min-width: 140px;
+        margin: 0;
       }
     }
 
@@ -666,6 +668,117 @@
           <div class="planet-tag">the superstar partner in crime</div>
         </button>
 
+<button class="planet" data-theme="Rathan" data-name="Rathan" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">R</div></div>
+          <div class="planet-name">Rathan</div>
+          <div class="planet-tag">always there for me</div>
+        </button>
+        <button class="planet" data-theme="Mithun" data-name="Mithun" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">M</div></div>
+          <div class="planet-name">Mithun</div>
+          <div class="planet-tag">the amazing brother</div>
+        </button>
+        <button class="planet" data-theme="Samarth" data-name="Samarth" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">S</div></div>
+          <div class="planet-name">Samarth</div>
+          <div class="planet-tag">the protector</div>
+        </button>
+        <button class="planet" data-theme="Sukesh" data-name="Sukesh" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">S</div></div>
+          <div class="planet-name">Sukesh</div>
+          <div class="planet-tag">the cool cousin</div>
+        </button>
+        <button class="planet" data-theme="Sandarshan" data-name="Sandarshan" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">S</div></div>
+          <div class="planet-name">Sandarshan</div>
+          <div class="planet-tag">the cool cousin</div>
+        </button>
+        <button class="planet" data-theme="AdhuAnna" data-name="Adhu Anna" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">A</div></div>
+          <div class="planet-name">Adhu Anna</div>
+          <div class="planet-tag">partner in crime</div>
+        </button>
+        <button class="planet" data-theme="PaviAnnaMakkimane" data-name="Pavi Anna Makkimane" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">P</div></div>
+          <div class="planet-name">Pavi Anna Makkimane</div>
+          <div class="planet-tag">always there for me</div>
+        </button>
+        <button class="planet" data-theme="VeeraAnna" data-name="Veera Anna" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">V</div></div>
+          <div class="planet-name">Veera Anna</div>
+          <div class="planet-tag">always smiling</div>
+        </button>
+        <button class="planet" data-theme="Sura" data-name="Sura" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">S</div></div>
+          <div class="planet-name">Sura</div>
+          <div class="planet-tag">always there for me</div>
+        </button>
+        <button class="planet" data-theme="MadhuAnna" data-name="Madhu Anna" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">M</div></div>
+          <div class="planet-name">Madhu Anna</div>
+          <div class="planet-tag">the best advisor</div>
+        </button>
+        <button class="planet" data-theme="ManuAnna" data-name="Manu Anna" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">M</div></div>
+          <div class="planet-name">Manu Anna</div>
+          <div class="planet-tag">the fun one</div>
+        </button>
+        <button class="planet" data-theme="VinodAnna" data-name="Vinod Anna" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">V</div></div>
+          <div class="planet-name">Vinod Anna</div>
+          <div class="planet-tag">the amazing brother</div>
+        </button>
+        <button class="planet" data-theme="Chinna" data-name="Chinna" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">C</div></div>
+          <div class="planet-name">Chinna</div>
+          <div class="planet-tag">the amazing brother</div>
+        </button>
+        <button class="planet" data-theme="NandaAnna" data-name="Nanda Anna" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">N</div></div>
+          <div class="planet-name">Nanda Anna</div>
+          <div class="planet-tag">always there for me</div>
+        </button>
+        <button class="planet" data-theme="ParadeepAnna" data-name="Paradeep Anna" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">P</div></div>
+          <div class="planet-name">Paradeep Anna</div>
+          <div class="planet-tag">the cool cousin</div>
+        </button>
+        <button class="planet" data-theme="Rithivik" data-name="Rithivik" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">R</div></div>
+          <div class="planet-name">Rithivik</div>
+          <div class="planet-tag">the cool cousin</div>
+        </button>
+        <button class="planet" data-theme="NadmaniPaviAnna" data-name="Nadmani Pavi Anna" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">N</div></div>
+          <div class="planet-name">Nadmani Pavi Anna</div>
+          <div class="planet-tag">always smiling</div>
+        </button>
+        <button class="planet" data-theme="Abhi" data-name="Abhi" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">A</div></div>
+          <div class="planet-name">Abhi</div>
+          <div class="planet-tag">the best advisor</div>
+        </button>
+        <button class="planet" data-theme="ParashaAnna" data-name="Parasha Anna" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">P</div></div>
+          <div class="planet-name">Parasha Anna</div>
+          <div class="planet-tag">the amazing brother</div>
+        </button>
+        <button class="planet" data-theme="RaviAnna" data-name="Ravi Anna" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">R</div></div>
+          <div class="planet-name">Ravi Anna</div>
+          <div class="planet-tag">always smiling</div>
+        </button>
+        <button class="planet" data-theme="RajaAnna" data-name="Raja Anna" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">R</div></div>
+          <div class="planet-name">Raja Anna</div>
+          <div class="planet-tag">the cool cousin</div>
+        </button>
+        <button class="planet" data-theme="RaguAnna" data-name="Ragu Anna" aria-haspopup="dialog">
+          <div class="planet-orb"><div class="initial">R</div></div>
+          <div class="planet-name">Ragu Anna</div>
+          <div class="planet-tag">always smiling</div>
+        </button>
+
       </div>
     </section>
 
@@ -732,7 +845,183 @@
           "Because we're closest in age, we spent the most time fighting over the TV remote 📺, snacks 🍕, and getting each other in trouble. But even though we fight like kids, you've always acted like a big, protective older brother when it counts 🦸‍♂️.",
           "Sending you all the love and this virtual rakhi 🪢 from your favorite little sister. Keep smiling, stay out of trouble, and remember I'm always cheering for you 🎉💖!"
         ]
-      }
+      },
+"Rathan": {
+        role: "always there for me",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Mithun": {
+        role: "the amazing brother",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Samarth": {
+        role: "the protector",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Sukesh": {
+        role: "the cool cousin",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Sandarshan": {
+        role: "the cool cousin",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Adhu Anna": {
+        role: "partner in crime",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Pavi Anna Makkimane": {
+        role: "always there for me",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Veera Anna": {
+        role: "always smiling",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Sura": {
+        role: "always there for me",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Madhu Anna": {
+        role: "the best advisor",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Manu Anna": {
+        role: "the fun one",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Vinod Anna": {
+        role: "the amazing brother",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Chinna": {
+        role: "the amazing brother",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Nanda Anna": {
+        role: "always there for me",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Paradeep Anna": {
+        role: "the cool cousin",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Rithivik": {
+        role: "the cool cousin",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Nadmani Pavi Anna": {
+        role: "always smiling",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Abhi": {
+        role: "the best advisor",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Parasha Anna": {
+        role: "the amazing brother",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Ravi Anna": {
+        role: "always smiling",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Raja Anna": {
+        role: "the cool cousin",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
+      "Ragu Anna": {
+        role: "always smiling",
+        paragraphs: [
+          "Happy Raksha Bandhan! Even though we might not see each other every day, you're always in my thoughts.",
+          "Thank you for always being such a wonderful brother and for always looking out for me. You mean so much to our family.",
+          "Here is your virtual rakhi! Wishing you all the happiness and success in the world. Love you!"
+        ]
+      },
     };
 
     const overlay = document.getElementById('letterOverlay');
