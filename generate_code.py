@@ -1,7 +1,7 @@
 import random
 
 names = ['Rathan', 'Mithun', 'Samarth', 'Sukesh', 'Sandarshan', 'Adhu Anna', 'Pavi Anna Makkimane', 'Veera Anna', 'Sura', 'Madhu Anna', 'Manu Anna', 'Vinod Anna', 'Chinna', 'Nanda Anna', 'Pradeep Anna', 'Rithivik', 'Nadmani Pavi Anna', 'Abhi', 'Prasha Anna', 'Ravi Anna', 'Raja Anna', 'Ragu Anna']
-tags = ['the amazing brother', 'always there for me', 'partner in crime', 'the cool cousin', 'the protector', 'my secret keeper', 'the fun one', 'the troublemaker', 'always smiling', 'the best advisor']
+tags = ['the amazing brother', 'the cool cousin', 'the fun one',  'always smiling',]
 
 random.seed(42)
 html = []
